@@ -1,0 +1,16 @@
+{
+    "name": "Anatoliy Ganzin",
+    "short_name": "Anatoliy",
+    "description": "Senior Frontend Engineer | Team Lead | Product Management",
+    "theme_color": "#0f172a",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "start_url": "/",
+    "icons": [
+        {
+            "src": "favicon.ico",
+            "sizes": "64x64",
+            "type": "image/x-icon"
+        }
+    ]
+}

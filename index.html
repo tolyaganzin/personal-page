@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- ===========================================================
+         META
+         =========================================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <meta
+        http-equiv="X-UA-Compatible"
+        content="IE=edge">
+
+    <meta
+        name="robots"
+        content="index,follow,max-image-preview:large">
+
+    <meta
+        name="author"
+        content="Anatoliy Ganzin">
+
+    <meta
+        name="theme-color"
+        content="#020617">
+
+    <meta
+        name="color-scheme"
+        content="dark light">
+
+    <!-- ===========================================================
+         SEO
+         =========================================================== -->
+
+    <title>
+
+        Anatoliy Ganzin | Senior Frontend Engineer | Team Lead | Product Manager
+
+    </title>
+
+    <meta
+        name="description"
+        content="Senior Frontend Engineer, Team Lead and Product Management professional with 10+ years of experience building enterprise Angular applications, leading engineering teams and delivering scalable SaaS products.">
+
+    <meta
+        name="keywords"
+        content="Angular, Angular Developer, Senior Frontend Engineer, Team Lead, Product Management, TypeScript, JavaScript, Tailwind CSS, Enterprise Software, Ukraine">
+
+    <link
+        rel="canonical"
+        href="https://tolyaganzin.github.io/">
+
+    <!-- ===========================================================
+         OPEN GRAPH
+         =========================================================== -->
+
+    <meta
+        property="og:type"
+        content="website">
+
+    <meta
+        property="og:title"
+        content="Anatoliy Ganzin">
+
+    <meta
+        property="og:description"
+        content="Senior Frontend Engineer • Team Lead • Product Management">
+
+    <meta
+        property="og:image"
+        content="assets/img/profile.jpg">
+
+    <meta
+        property="og:url"
+        content="https://tolyaganzin.github.io/">
+
+    <meta
+        property="og:site_name"
+        content="Anatoliy Ganzin">
+
+    <!-- ===========================================================
+         TWITTER
+         =========================================================== -->
+
+    <meta
+        name="twitter:card"
+        content="summary_large_image">
+
+    <meta
+        name="twitter:title"
+        content="Anatoliy Ganzin">
+
+    <meta
+        name="twitter:description"
+        content="Senior Frontend Engineer | Team Lead">
+
+    <meta
+        name="twitter:image"
+        content="assets/img/profile.jpg">
+
+    <!-- ===========================================================
+         ICONS
+         =========================================================== -->
+
+    <link
+        rel="icon"
+        href="assets/icons/icon.ico">
+
+    <link
+        rel="manifest"
+        href="manifest.webmanifest">
+
+    <link
+        rel="preload"
+        href="assets/img/profile.jpg"
+        as="image">
+
+    <!-- ===========================================================
+         TAILWIND
+         =========================================================== -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+
+        tailwind.config = {
+
+            darkMode: "class",
+
+            theme: {
+
+                extend: {
+
+                    colors: {
+
+                        primary: "#2563eb",
+
+                        secondary: "#9333ea",
+
+                        accent: "#06b6d4"
+
+                    },
+
+                    container: {
+
+                        center: true,
+
+                        padding: "1.5rem"
+
+                    }
+
+                }
+
+            }
+
+        };
+
+    </script>
+
+    <!-- ===========================================================
+         CSS
+         =========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="css/styles.css">
+
+    <!-- ===========================================================
+         JSON-LD
+         =========================================================== -->
+
+    <script type="application/ld+json">
+
+{
+"@context":"https://schema.org",
+"@type":"Person",
+"name":"Anatoliy Ganzin",
+"jobTitle":"Senior Frontend Engineer",
+"email":"mailto:tolyaganzin@gmail.com",
+"image":"assets/img/profile.jpg",
+"url":"https://tolyaganzin.github.io/",
+"sameAs":[
+"https://github.com/tolyaganzin",
+"https://www.linkedin.com/in/anatoliy-ganzin-9b4152254/",
+"https://dou.ua/users/anatoliy-ganzin/",
+"https://djinni.co/q/ee4ffe2335/"
+]
+}
+
+    </script>
+
+</head>
+
+<body
+    class="bg-slate-100
+           dark:bg-slate-950
+           text-slate-800
+           dark:text-white
+           duration-300">
+
+<!-- ===========================================================
+     PAGE PROGRESS
+     =========================================================== -->
+
+<div
+    id="progress"
+    class="fixed
+           top-0
+           left-0
+           h-1
+           w-0
+           z-[100]
+           bg-gradient-to-r
+           from-primary
+           to-secondary">
+</div>
+
+<!-- ===========================================================
+     NAVIGATION
+     =========================================================== -->
+
+<nav>
+
+    <div class="container">
+
+        <div class="nav">
+
+            <a
+                href="index.html"
+                class="logo"
+                data-page="home">
+
+                AG
+
+            </a>
+
+            <div class="desktop-menu">
+
+                <a href="pages/about.html" data-page="about">About</a>
+
+                <a href="pages/experience.html" data-page="experience">Experience</a>
+
+                <a href="pages/skills.html" data-page="skills">Skills</a>
+
+                <a href="pages/projects.html" data-page="projects">Projects</a>
+
+                <a href="pages/education.html" data-page="education">Education</a>
+
+                <a href="pages/contact.html" data-page="contact">Contact</a>
+
+            </div>
+
+            <div class="flex items-center gap-3">
+
+                <button
+                    id="themeToggle"
+                    class="icon-button">
+
+                    🌙
+
+                </button>
+
+                <button
+                    id="menuButton"
+                    class="icon-button lg:hidden">
+
+                    ☰
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ===========================================================
+     MOBILE MENU
+     =========================================================== -->
+
+<div
+    id="mobileMenu"
+    class="mobile-menu">
+
+    <a href="pages/about.html" data-page="about">About</a>
+
+    <a href="pages/experience.html" data-page="experience">Experience</a>
+
+    <a href="pages/skills.html" data-page="skills">Skills</a>
+
+    <a href="pages/projects.html" data-page="projects">Projects</a>
+
+    <a href="pages/education.html" data-page="education">Education</a>
+
+    <a href="pages/contact.html" data-page="contact">Contact</a>
+
+</div>
+
+<!-- ===========================================================
+     HERO
+     =========================================================== -->
+
+<header
+    id="hero"
+    class="hero">
+
+    <div class="container">
+
+        <div class="hero-grid">
+
+            <div class="fade-left">
+
+                <span class="badge">
+
+                    Available for Remote Opportunities
+
+                </span>
+
+                <h1>
+
+                    Anatoliy Ganzin
+
+                </h1>
+
+                <h2 data-typewriter>
+
+                    Senior Frontend Engineer
+
+                    <br>
+
+                    Team Lead
+
+                    <br>
+
+                    Product Management
+
+                </h2>
+
+                <p>
+
+                    Building enterprise Angular applications,
+                    leading engineering teams,
+                    improving products,
+                    and delivering scalable SaaS solutions
+                    for more than a decade.
+
+                </p>
+
+                <div class="buttons">
+
+                    <a
+                        href="#contact"
+                        class="btn btn-primary">
+
+                        Contact Me
+
+                    </a>
+
+                    <a
+                        href="assets/pdf/Anatoliy_Ganzin_General.pdf"
+                        class="btn btn-secondary">
+
+                        Download CV
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="fade-right">
+
+                <img
+                    src="assets/img/profile.jpg"
+                    alt="Anatoliy Ganzin"
+                    class="profile">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ===========================================================
+     STATS
+     =========================================================== -->
+
+<section
+    id="stats"
+    class="section-sm">
+
+    <div class="container">
+
+        <div class="stats-grid">
+
+            <div class="stat">
+
+                <h3 data-counter="10">0</h3>
+
+                <span>Years Experience</span>
+
+            </div>
+
+            <div class="stat">
+
+                <h3 data-counter="2000">0</h3>
+
+                <span>Enterprise Users</span>
+
+            </div>
+
+            <div class="stat">
+
+                <h3 data-counter="30">0</h3>
+
+                <span>% Cost Reduction</span>
+
+            </div>
+
+            <div class="stat">
+
+                <h3 data-counter="20">0</h3>
+
+                <span>Engineers Worked With</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     DYNAMIC CONTENT STARTS HERE
+     =========================================================== -->
+
+<main id="pages">
+  <!-- ===========================================================
+     DYNAMIC PAGES
+     =========================================================== -->
+
+    <!--
+        Loaded automatically by js/app.js
+
+        pages/about.html
+        pages/experience.html
+        pages/skills.html
+        pages/projects.html
+        pages/education.html
+        pages/contact.html
+    -->
+
+</main>
+
+<!-- ===========================================================
+     SCROLL INDICATOR
+     =========================================================== -->
+
+<div
+    id="scrollIndicator"
+    class="scroll-indicator">
+
+    <span>
+
+        Scroll
+
+    </span>
+
+</div>
+
+<!-- ===========================================================
+     BACK TO TOP
+     =========================================================== -->
+
+<button
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Back to top"
+    onclick="PortfolioApp.scrollTop()">
+
+    ↑
+
+</button>
+
+<!-- ===========================================================
+     FOOTER
+     =========================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- ====================================== -->
+            <!-- LEFT -->
+            <!-- ====================================== -->
+
+            <div>
+
+                <div class="logo mb-6">
+
+                    AG
+
+                </div>
+
+                <p class="footer-text">
+
+                    Senior Frontend Engineer,
+                    Team Lead and Product Management professional
+                    focused on building scalable enterprise software,
+                    leading engineering teams,
+                    and delivering modern digital products.
+
+                </p>
+
+                <div class="social-links mt-8">
+
+                    <a
+                        href="https://github.com/tolyaganzin"
+                        target="_blank"
+                        aria-label="GitHub">
+
+                        GitHub
+
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/anatoliy-ganzin-9b4152254/"
+                        target="_blank"
+                        aria-label="LinkedIn">
+
+                        LinkedIn
+
+                    </a>
+
+                    <a
+                        href="https://dou.ua/users/anatoliy-ganzin/"
+                        target="_blank"
+                        aria-label="DOU">
+
+                        DOU
+
+                    </a>
+
+                    <a
+                        href="https://djinni.co/q/ee4ffe2335/"
+                        target="_blank"
+                        aria-label="Djinni">
+
+                        Djinni
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ====================================== -->
+            <!-- CENTER -->
+            <!-- ====================================== -->
+
+            <div>
+
+                <h3>
+
+                    Navigation
+
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+
+                        <a href="pages/about.html">
+
+                            About
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="pages/experience.html">
+
+                            Experience
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="pages/skills.html">
+
+                            Skills
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="pages/projects.html">
+
+                            Projects
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="pages/education.html">
+
+                            Education
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="pages/contact.html">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- ====================================== -->
+            <!-- RIGHT -->
+            <!-- ====================================== -->
+
+            <div>
+
+                <h3>
+
+                    Contact
+
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+
+                        <a href="mailto:tolyaganzin@gmail.com">
+
+                            tolyaganzin@gmail.com
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        Zaporizhzhia, Ukraine
+
+                    </li>
+
+                    <li>
+
+                        Remote
+
+                    </li>
+
+                    <li>
+
+                        Hybrid
+
+                    </li>
+
+                    <li>
+
+                        Relocation
+
+                    </li>
+
+                </ul>
+
+                <a
+                    href="assets/pdf/Anatoliy_Ganzin_CV_Corporate.pdf"
+                    class="btn btn-primary mt-8" target="_blank">
+
+                    Download Resume
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- ====================================== -->
+
+        <div class="footer-bottom">
+
+            <p>
+
+                ©
+
+                <span id="year"></span>
+
+                Anatoliy Ganzin.
+
+                All rights reserved.
+
+            </p>
+
+            <p>
+
+                Built with
+
+                HTML5,
+
+                Tailwind CSS,
+
+                JavaScript,
+
+                GitHub Pages.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ===========================================================
+     JAVASCRIPT
+     =========================================================== -->
+
+<script src="js/theme.js"></script>
+
+<script src="js/data.js"></script>
+
+<script src="js/app.js"></script>
+
+<!-- ===========================================================
+     OPTIONAL SERVICE WORKER
+     =========================================================== -->
+
+<script>
+
+if ("serviceWorker" in navigator) {
+
+    window.addEventListener(
+
+        "load",
+
+        () => {
+
+            navigator.serviceWorker
+
+                .register("sw.js")
+
+                .then(registration => {
+
+                    console.log(
+
+                        "Service Worker registered",
+
+                        registration.scope
+
+                    );
+
+                })
+
+                .catch(error => {
+
+                    console.warn(
+
+                        "Service Worker registration failed",
+
+                        error
+
+                    );
+
+                });
+
+        }
+
+    );
+
+}
+
+</script>
+
+<!-- ===========================================================
+     OPTIONAL ANALYTICS
+     Replace G-XXXXXXXXXX with your GA4 ID if needed.
+     =========================================================== -->
+
+<!--
+
+<script async
+        src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX">
+</script>
+
+<script>
+
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+
+    dataLayer.push(arguments);
+
+}
+
+gtag("js", new Date());
+
+gtag("config", "G-XXXXXXXXXX");
+
+</script>
+
+-->
+
+<!-- ===========================================================
+     NOSCRIPT
+     =========================================================== -->
+
+<noscript>
+
+    <div class="noscript-warning">
+
+        This portfolio requires JavaScript to load all sections.
+        Please enable JavaScript in your browser.
+
+    </div>
+
+</noscript>
+
+<!-- ===========================================================
+     END OF DOCUMENT
+     =========================================================== -->
+
+</body>
+
+</html>

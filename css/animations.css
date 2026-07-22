@@ -1,0 +1,501 @@
+/* ===========================================================
+   ANIMATIONS
+   =========================================================== */
+
+:root {
+
+    --transition-fast: .25s ease;
+
+    --transition-normal: .45s ease;
+
+    --transition-slow: .8s ease;
+
+}
+
+/* ===========================================================
+   Fade Up
+   =========================================================== */
+
+.fade-up {
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+    transition:
+        opacity var(--transition-normal),
+        transform var(--transition-normal);
+
+}
+
+.fade-up.visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* ===========================================================
+   Fade Left
+   =========================================================== */
+
+.fade-left {
+
+    opacity: 0;
+
+    transform: translateX(-60px);
+
+    transition:
+        opacity var(--transition-normal),
+        transform var(--transition-normal);
+
+}
+
+.fade-left.visible {
+
+    opacity: 1;
+
+    transform: translateX(0);
+
+}
+
+/* ===========================================================
+   Fade Right
+   =========================================================== */
+
+.fade-right {
+
+    opacity: 0;
+
+    transform: translateX(60px);
+
+    transition:
+        opacity var(--transition-normal),
+        transform var(--transition-normal);
+
+}
+
+.fade-right.visible {
+
+    opacity: 1;
+
+    transform: translateX(0);
+
+}
+
+/* ===========================================================
+   Zoom
+   =========================================================== */
+
+.zoom {
+
+    opacity: 0;
+
+    transform: scale(.92);
+
+    transition:
+        opacity var(--transition-normal),
+        transform var(--transition-normal);
+
+}
+
+.zoom.visible {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+}
+
+/* ===========================================================
+   Blur
+   =========================================================== */
+
+.blur-in {
+
+    opacity: 0;
+
+    filter: blur(12px);
+
+    transition:
+        opacity .7s ease,
+        filter .7s ease;
+
+}
+
+.blur-in.visible {
+
+    opacity: 1;
+
+    filter: blur(0);
+
+}
+
+/* ===========================================================
+   Float
+   =========================================================== */
+
+@keyframes float {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.float {
+
+    animation:
+
+        float 6s ease-in-out infinite;
+
+}
+
+/* ===========================================================
+   Pulse
+   =========================================================== */
+
+@keyframes pulseGlow {
+
+    0% {
+
+        box-shadow:
+
+            0 0 0 rgba(37,99,235,.25);
+
+    }
+
+    50% {
+
+        box-shadow:
+
+            0 0 45px rgba(37,99,235,.35);
+
+    }
+
+    100% {
+
+        box-shadow:
+
+            0 0 0 rgba(37,99,235,.25);
+
+    }
+
+}
+
+.pulse {
+
+    animation:
+
+        pulseGlow 4s infinite;
+
+}
+
+/* ===========================================================
+   Gradient
+   =========================================================== */
+
+@keyframes gradient {
+
+    0% {
+
+        background-position: 0% 50%;
+
+    }
+
+    50% {
+
+        background-position: 100% 50%;
+
+    }
+
+    100% {
+
+        background-position: 0% 50%;
+
+    }
+
+}
+
+.gradient {
+
+    background-size: 400%;
+
+    animation:
+
+        gradient 12s linear infinite;
+
+}
+
+/* ===========================================================
+   Rotate
+   =========================================================== */
+
+@keyframes rotate {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+.rotate {
+
+    animation:
+
+        rotate 20s linear infinite;
+
+}
+
+/* ===========================================================
+   Marquee
+   =========================================================== */
+
+@keyframes marquee {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(-50%);
+
+    }
+
+}
+
+.marquee {
+
+    display: flex;
+
+    width: max-content;
+
+    animation:
+
+        marquee 40s linear infinite;
+
+}
+
+.marquee:hover {
+
+    animation-play-state: paused;
+
+}
+
+/* ===========================================================
+   Counter
+   =========================================================== */
+
+.counter {
+
+    transition:
+
+        transform .3s ease;
+
+}
+
+.counter:hover {
+
+    transform: scale(1.08);
+
+}
+
+/* ===========================================================
+   Timeline
+   =========================================================== */
+
+.timeline-item {
+
+    opacity: 0;
+
+    transform: translateY(50px);
+
+    transition:
+
+        all .55s ease;
+
+}
+
+.timeline-item.visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* ===========================================================
+   Skill Card
+   =========================================================== */
+
+.skill-card {
+
+    transition:
+
+        transform .25s ease,
+
+        box-shadow .25s ease;
+
+}
+
+.skill-card:hover {
+
+    transform:
+
+        translateY(-8px);
+
+    box-shadow:
+
+        0 18px 50px rgba(0,0,0,.18);
+
+}
+
+/* ===========================================================
+   Project Card
+   =========================================================== */
+
+.project-card {
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+.project-card:hover {
+
+    transform:
+
+        translateY(-12px);
+
+    box-shadow:
+
+        0 35px 90px rgba(0,0,0,.2);
+
+}
+
+/* ===========================================================
+   Buttons
+   =========================================================== */
+
+.btn {
+
+    transition:
+
+        transform .25s ease,
+
+        box-shadow .25s ease;
+
+}
+
+.btn:hover {
+
+    transform:
+
+        translateY(-3px);
+
+}
+
+.btn:active {
+
+    transform:
+
+        scale(.97);
+
+}
+
+/* ===========================================================
+   Image
+   =========================================================== */
+
+.profile {
+
+    transition:
+
+        transform .5s ease;
+
+}
+
+.profile:hover {
+
+    transform:
+
+        scale(1.02)
+
+        rotate(.6deg);
+
+}
+
+/* ===========================================================
+   Scroll Indicator
+   =========================================================== */
+
+@keyframes scroll {
+
+    0% {
+
+        transform:
+
+            translateY(0);
+
+        opacity:1;
+
+    }
+
+    50% {
+
+        transform:
+
+            translateY(8px);
+
+        opacity:.5;
+
+    }
+
+    100% {
+
+        transform:
+
+            translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+.scroll-indicator {
+
+    animation:
+
+        scroll 2s infinite;
+
+}

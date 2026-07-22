@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Anatoliy Ganzin</title>
+    <link rel="icon" href="../assets/icons/icon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#9333ea",
+                        accent: "#06b6d4"
+                    },
+                    container: {
+                        center: true,
+                        padding: "1.5rem"
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="bg-slate-100 dark:bg-slate-950 text-slate-800 dark:text-white duration-300">
+<nav>
+    <div class="container">
+        <div class="nav">
+            <a href="../index.html" class="logo" data-page="home">AG</a>
+            <div class="desktop-menu">
+                <a href="about.html" data-page="about">About</a>
+                <a href="experience.html" data-page="experience">Experience</a>
+                <a href="skills.html" data-page="skills">Skills</a>
+                <a href="projects.html" data-page="projects">Projects</a>
+                <a href="education.html" data-page="education">Education</a>
+                <a href="contact.html" data-page="contact">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button id="themeToggle" class="icon-button">🌙</button>
+                <button id="menuButton" class="icon-button lg:hidden">☰</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="mobileMenu" class="mobile-menu">
+    <a href="about.html" data-page="about">About</a>
+    <a href="experience.html" data-page="experience">Experience</a>
+    <a href="skills.html" data-page="skills">Skills</a>
+    <a href="projects.html" data-page="projects">Projects</a>
+    <a href="education.html" data-page="education">Education</a>
+    <a href="contact.html" data-page="contact">Contact</a>
+</div>
+
+<main>
+<section id="education" class="section">
+
+    <div class="container">
+
+        <div class="head-container  text-center fade-up">
+
+            <span class="badge">
+
+                Education & Certifications
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Continuous Learning
+
+            </h2>
+
+            <p class="section-subtitle mx-auto mt-6">
+
+                Strong academic foundation combined with more than a decade of
+                practical enterprise experience and continuous self-development.
+
+            </p>
+
+        </div>
+
+        <div class="timeline mt-24">
+
+            <!-- ======================================================= -->
+
+            <article class="timeline-item p-10">
+
+                <div class="timeline-dot"></div>
+
+                <div class="flex justify-between items-center flex-wrap gap-4">
+
+                    <div>
+
+                        <h3 class="text-3xl font-black">
+
+                            Bachelor of Applied Science
+
+                        </h3>
+
+                        <p class="mt-2 text-blue-500 font-semibold">
+
+                            Computer Science
+
+                        </p>
+
+                    </div>
+
+                    <span class="badge">
+
+                        2013 — 2017
+
+                    </span>
+
+                </div>
+
+                <p class="mt-8 leading-8">
+
+                    Graduated with a strong technical foundation in software
+                    engineering, programming, algorithms, databases,
+                    networking and software architecture.
+
+                </p>
+
+            </article>
+
+            <!-- ======================================================= -->
+
+            <article class="timeline-item p-10 mt-12">
+
+                <div class="timeline-dot"></div>
+
+                <div class="flex justify-between items-center flex-wrap gap-4">
+
+                    <div>
+
+                        <h3 class="text-3xl font-black">
+
+                            Professional Development
+
+                        </h3>
+
+                    </div>
+
+                    <span class="badge">
+
+                        Ongoing
+
+                    </span>
+
+                </div>
+
+                <p class="mt-8 leading-8">
+
+                    Continuous learning through enterprise projects,
+                    architecture reviews,
+                    AI-assisted development,
+                    modern frontend technologies
+                    and technical leadership.
+
+                </p>
+
+                <div class="skill-tags mt-10">
+
+                    <span class="skill-tag">Angular</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Leadership</span>
+                    <span class="skill-tag">Architecture</span>
+                    <span class="skill-tag">AI</span>
+                    <span class="skill-tag">Cloud</span>
+                    <span class="skill-tag">Product</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+</main>
+<script src="../js/theme.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>

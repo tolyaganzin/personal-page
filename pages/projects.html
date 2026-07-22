@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Anatoliy Ganzin</title>
+    <link rel="icon" href="../assets/icons/icon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#9333ea",
+                        accent: "#06b6d4"
+                    },
+                    container: {
+                        center: true,
+                        padding: "1.5rem"
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="bg-slate-100 dark:bg-slate-950 text-slate-800 dark:text-white duration-300">
+<nav>
+    <div class="container">
+        <div class="nav">
+            <a href="../index.html" class="logo" data-page="home">AG</a>
+            <div class="desktop-menu">
+                <a href="about.html" data-page="about">About</a>
+                <a href="experience.html" data-page="experience">Experience</a>
+                <a href="skills.html" data-page="skills">Skills</a>
+                <a href="projects.html" data-page="projects">Projects</a>
+                <a href="education.html" data-page="education">Education</a>
+                <a href="contact.html" data-page="contact">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button id="themeToggle" class="icon-button">🌙</button>
+                <button id="menuButton" class="icon-button lg:hidden">☰</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="mobileMenu" class="mobile-menu">
+    <a href="about.html" data-page="about">About</a>
+    <a href="experience.html" data-page="experience">Experience</a>
+    <a href="skills.html" data-page="skills">Skills</a>
+    <a href="projects.html" data-page="projects">Projects</a>
+    <a href="education.html" data-page="education">Education</a>
+    <a href="contact.html" data-page="contact">Contact</a>
+</div>
+
+<main>
+<section id="projects" class="section">
+
+    <div class="container">
+
+        <div class="head-container text-center fade-up visible">
+
+            <span class="badge">
+
+                Featured Projects
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Products I've Helped Build
+
+            </h2>
+
+            <p class="section-subtitle mx-auto mt-6">
+
+                Enterprise platforms, SaaS applications and technical consulting
+                projects that improved user experience, scalability and business
+                performance.
+
+            </p>
+
+        </div>
+
+        <!-- ===================================================== -->
+        <!-- TRIBELOO -->
+        <!-- ===================================================== -->
+
+        <article class="project-card mt-20 fade-up visible">
+
+            <div class="project-image">
+                <img
+                    src="../assets/img/tribeloo.png"
+                    alt="Tribeloo"
+                    >
+
+            </div>
+    
+
+            <div class="project-content">
+
+                <div class="flex justify-between items-center flex-wrap gap-4">
+
+                    <div>
+
+                        <h3 class="text-4xl font-black">
+
+                            Tribeloo
+
+                        </h3>
+
+                        <p class="mt-2 text-blue-500 font-semibold">
+
+                            Senior Frontend Engineer • Team Lead • Product Management
+
+                        </p>
+
+                    </div>
+
+                    <span class="badge">
+
+                        2017 — 2024
+
+                    </span>
+
+                </div>
+
+                <p class="mt-8 leading-8">
+
+                    Enterprise Workplace Management platform helping
+                    organizations optimize hybrid workspaces,
+                    office occupancy,
+                    desk booking,
+                    meeting rooms,
+                    visitor management
+                    and workplace analytics.
+
+                </p>
+
+                <div class="grid-2 mt-12">
+
+                    <div>
+
+                        <h4 class="font-bold text-xl">
+
+                            Responsibilities
+
+                        </h4>
+
+                        <ul class="mt-5 space-y-3">
+
+                            <li>✔ Angular Architecture</li>
+
+                            <li>✔ Team Leadership</li>
+
+                            <li>✔ Product Planning</li>
+
+                            <li>✔ Frontend Development</li>
+
+                            <li>✔ UI/UX Improvements</li>
+
+                            <li>✔ Performance Optimization</li>
+
+                            <li>✔ API Integrations</li>
+
+                            <li>✔ Technical Reviews</li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="font-bold text-xl">
+
+                            Business Impact
+
+                        </h4>
+
+                        <ul class="mt-5 space-y-3">
+
+                            <li>🏆 2000+ active users</li>
+
+                            <li>🏆 Hybrid Workplace Solution</li>
+
+                            <li>🏆 Microsoft Teams Integration</li>
+
+                            <li>🏆 Outlook Integration</li>
+
+                            <li>🏆 RFID Desk Booking</li>
+
+                            <li>🏆 Interactive Office Maps</li>
+
+                            <li>🏆 PWA Support</li>
+
+                            <li>🏆 Up to 30% operational savings</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <div class="skill-tags mt-12">
+
+                    <span class="skill-tag">Angular</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Tailwind</span>
+                    <span class="skill-tag">PrimeNG</span>
+                    <span class="skill-tag">Material</span>
+                    <span class="skill-tag">RxJS</span>
+                    <span class="skill-tag">Signals</span>
+                    <span class="skill-tag">SSR</span>
+                    <span class="skill-tag">REST API</span>
+                    <span class="skill-tag">PWA</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- ===================================================== -->
+        <!-- SYNCIFY -->
+        <!-- ===================================================== -->
+
+        <article class="project-card mt-20 fade-up visible">
+            <div class="project-image"> 
+                <img
+                    src="../assets/img/sincify.svg"
+                    alt="Syncify"
+                    >
+            </div>
+
+            <div class="project-content">
+
+                <div class="flex justify-between items-center flex-wrap gap-4">
+
+                    <div>
+
+                        <h3 class="text-4xl font-black">
+
+                            Syncify
+
+                        </h3>
+
+                        <p class="mt-2 text-blue-500 font-semibold">
+
+                            Senior Frontend Engineer
+
+                        </p>
+
+                    </div>
+
+                    <span class="badge">
+
+                        Contract
+
+                    </span>
+
+                </div>
+
+                <p class="mt-8 leading-8">
+
+                    Modern Shopify integration platform connecting
+                    payment providers,
+                    shipping services
+                    and order tracking
+                    into one streamlined experience.
+
+                </p>
+
+                <div class="skill-tags mt-12">
+
+                    <span class="skill-tag">Angular</span>
+                    <span class="skill-tag">Shopify</span>
+                    <span class="skill-tag">Payments</span>
+                    <span class="skill-tag">Delivery</span>
+                    <span class="skill-tag">REST API</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- ===================================================== -->
+        <!-- IVOFLOW -->
+        <!-- ===================================================== -->
+
+        <article class="project-card mt-20 fade-up visible">
+            <div class="project-image"> 
+                <img
+                    src="../assets/img/ivoflow.svg"
+                    alt="Ivoflow"
+                    >   
+            </div>
+
+            <div class="project-content">
+
+                <div class="flex justify-between items-center flex-wrap gap-4">
+
+                    <div>
+
+                        <h3 class="text-4xl font-black">
+
+                            Ivoflow
+
+                        </h3>
+
+                        <p class="mt-2 text-blue-500 font-semibold">
+
+                            Technical Consultant
+
+                        </p>
+
+                    </div>
+
+                    <span class="badge">
+
+                        Architecture Audit
+
+                    </span>
+
+                </div>
+
+                <p class="mt-8 leading-8">
+
+                    Technical assessment of an enterprise Angular/Nx platform.
+                    Delivered architecture recommendations,
+                    scalability improvements
+                    and modernization roadmap
+                    for a team of more than twenty engineers.
+
+                </p>
+
+                <div class="grid-2 mt-10">
+
+                    <div>
+
+                        <h4 class="font-bold">
+
+                            Focus Areas
+
+                        </h4>
+
+                        <ul class="mt-5 space-y-3">
+
+                            <li>✔ Angular Architecture</li>
+
+                            <li>✔ Nx Workspace</li>
+
+                            <li>✔ Performance Review</li>
+
+                            <li>✔ Code Quality</li>
+
+                            <li>✔ Developer Experience</li>
+
+                        </ul>
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="font-bold">
+
+                            Result
+
+                        </h4>
+
+                        <ul class="mt-5 space-y-3">
+
+                            <li>🏆 Product Version 3 Review</li>
+
+                            <li>🏆 Modern Architecture</li>
+
+                            <li>🏆 Best Practice Documentation</li>
+
+                            <li>🏆 Team Recommendations</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <div class="skill-tags mt-12">
+
+                    <span class="skill-tag">Angular</span>
+                    <span class="skill-tag">Nx</span>
+                    <span class="skill-tag">Architecture</span>
+                    <span class="skill-tag">Consulting</span>
+                    <span class="skill-tag">Enterprise</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+</main>
+<script src="../js/theme.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>
